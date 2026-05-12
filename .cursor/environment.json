@@ -1,0 +1,17 @@
+{
+  "name": "Jambox frontend",
+  "install": "npm ci && npm run build",
+  "ports": [
+    {
+      "name": "jambox-frontend",
+      "port": 8100
+    }
+  ],
+  "terminals": [
+    {
+      "name": "frontend",
+      "command": "npm run start -- --host 0.0.0.0 --port 8100",
+      "description": "Ionic Angular dev server on port 8100."
+    }
+  ]
+}

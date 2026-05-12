@@ -1,0 +1,25 @@
+/*
+ * Ionic CSS — REQUIRED.
+ * Without these the foundational rules like `.ion-page { position: absolute }`
+ * and `.ion-page-hidden { display: none !important }` are missing, which causes
+ * every routed page to render as an inline element stacked vertically.
+ */
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+
+/* Optional Ionic CSS utilities. */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+html,
+body,
+ion-app,
+ion-router-outlet {
+  height: 100%;
+}

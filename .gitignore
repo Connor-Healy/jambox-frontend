@@ -1,0 +1,12 @@
+node_modules/
+.angular/
+dist/
+www/
+.ionic/
+.sass-cache/
+coverage/
+.idea/
+.vscode/
+*.log
+.env
+.env.*
